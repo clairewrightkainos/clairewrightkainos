@@ -1,6 +1,6 @@
-## Hi there 👋
 
-\![Course Complete](https://img.shields.io/badge/GitHub%20Copilot%20MAP%20Course-Complete%20%E2%9C%93-brightgreen?style=for-the-badge&logo=github)
+
+![Course Complete](https://img.shields.io/badge/GitHub%20Copilot%20MAP%20Course-Complete%20%E2%9C%93-brightgreen?style=for-the-badge&logo=github)
 
 <!--
 **clairewrightkainos/clairewrightkainos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
