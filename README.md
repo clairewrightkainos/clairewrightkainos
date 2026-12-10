@@ -2,6 +2,7 @@
 
 ![Course Complete](https://img.shields.io/badge/GitHub%20Copilot%20MAP%20Course-Complete%20%E2%9C%93-brightgreen?style=for-the-badge&logo=github)
 
+<a href="https://www.credly.com/badges/bb241725-7957-4cd1-9c8a-13cf887eca11/public_url"><img src="aws-certified-cloud-practitioner.png" width="120" alt="AWS Certified Cloud Practitioner"></a>
 <!--
 **clairewrightkainos/clairewrightkainos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
